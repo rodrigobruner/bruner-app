@@ -1,4 +1,5 @@
 import styled from "styled-components"
+import NextImage from "next/image"
 
 // --------------------------------------------------
 // About section 
@@ -20,7 +21,7 @@ export const AboutContainer = styled.section`
   }
 `;
 
-export const RoundedImage = styled.img`
+export const RoundedImage = styled(NextImage)`
   width: min(300px, 25%);
   height: auto;
   border-radius: 50%;

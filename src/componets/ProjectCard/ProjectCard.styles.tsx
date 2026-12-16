@@ -1,4 +1,5 @@
 import styled from "styled-components"
+import NextImage from "next/image"
 
 export const ProjectCardContainer = styled.div`
   background: #fff;
@@ -47,8 +48,12 @@ export const ProjectCardContainer = styled.div`
   } 
 `;
 
-export const ProjectImage = styled.img`
+export const ProjectImageWrapper = styled.div`
+  position: relative;
   width: 100%;
   height: 400px;
+`;
+
+export const ProjectImage = styled(NextImage)`
   object-fit: contain;
 `;

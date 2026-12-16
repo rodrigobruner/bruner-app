@@ -36,7 +36,7 @@ export default function RockSection(args: RockArgs) {
             <RockDescription>{args.description}</RockDescription>
             <RockGrid>
                 <FlipCard
-                    image={rock_alice_cooper_2026}
+                    image={rock_alice_cooper_2026.src}
                     title='Alice Cooper'
                     subtitle='Alice`s Attic'
                     note='Windsor, ON, Canada'
@@ -44,7 +44,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.alicecooper2026.description} />
 
                 <FlipCard
-                    image={rock_twisted_sister_2026}
+                    image={rock_twisted_sister_2026.src}
                     title='Twisted Sister'
                     subtitle='Featuring Sebastian Bach on Lead Vocals'
                     note='Niagra Falls, ON, Canada'
@@ -52,7 +52,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.twisted_sister2026.description} />
 
                 <FlipCard
-                    image={rock_acdc_2026}
+                    image={rock_acdc_2026.src}
                     title='AC/DC'
                     subtitle='Power up Tour 2026'
                     note='Toronto, ON, Canada'
@@ -61,35 +61,35 @@ export default function RockSection(args: RockArgs) {
                     moreText={args.shows.acdc2026.moreText}
                     moreUrl={args.shows.acdc2026.moreUrl} />
                 <FlipCard
-                    image={rock_iron_maden_2026}
+                    image={rock_iron_maden_2026.src}
                     title='Iron Maiden'
                     subtitle='Run For Your Lives World Tour 2026'
                     note='Toronto, ON, Canada'
                     date={args.shows.ironmaiden2026.date}
                     text={args.shows.ironmaiden2026.description} />
                 <FlipCard
-                    image={rock_gunsnroses_2026}
+                    image={rock_gunsnroses_2026.src}
                     title="Guns N' Roses"
                     subtitle='World Tour 2026'
                     note='Toronto, ON, Canada'
                     date={args.shows.gunsnroses.date}
                     text={args.shows.gunsnroses.description} />
                 <FlipCard
-                    image={rock_lynyrd_skynyrd_2026}
+                    image={rock_lynyrd_skynyrd_2026.src}
                     title="Lynyrd Skynyrd"
                     subtitle='Lynyrd Skynyrd x Foreigner'
                     note='Toronto, ON, Canada'
                     date={args.shows.lynyrd_skynyrd.date}
                     text={args.shows.lynyrd_skynyrd.description} />
                 <FlipCard
-                    image={rock_motleycrue_2026}
+                    image={rock_motleycrue_2026.src}
                     title='Mötley Crüe'
                     subtitle='The Return Of The Carnival Of Sins'
                     note='Toronto, ON, Canada'
                     date={args.shows.motleycrue.date}
                     text={args.shows.motleycrue.description} />
                 <FlipCard
-                    image={rock_theoffspring_2025}
+                    image={rock_theoffspring_2025.src}
                     title='The Offspring'
                     subtitle='Supercharged 2025'
                     note='Toronto, ON, Canada'
@@ -97,7 +97,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.theoffspring.description} />
 
                 <FlipCard
-                    image={rock_acdc_2025}
+                    image={rock_acdc_2025.src}
                     title='AC/DC'
                     subtitle='Power up Tour 2025'
                     note='Cleveland, OH, USA'
@@ -105,7 +105,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.acdc2025.description} />
 
                 <FlipCard
-                    image={rock_velhas_virgens_2024}
+                    image={rock_velhas_virgens_2024.src}
                     title='Velhas Virgens'
                     subtitle='O bar me chama'
                     note='Joinville, SC, Brazil'
@@ -113,7 +113,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.velhasvirgens.description} />
 
                 <FlipCard
-                    image={rock_massacration_2023}
+                    image={rock_massacration_2023.src}
                     title='Massacration'
                     subtitle='Metal is my life'
                     note='Joinville, SC, Brazil'
@@ -121,7 +121,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.massacration.description} />
 
                 <FlipCard
-                    image={rock_kiss_2023}
+                    image={rock_kiss_2023.src}
                     title='Kiss'
                     subtitle='End of the road'
                     note='Florianópolis, SC, Brazil'
@@ -129,7 +129,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.kiss.description} />
 
                 <FlipCard
-                    image={rock_scorpions_2023}
+                    image={rock_scorpions_2023.src}
                     title='Scorpions'
                     subtitle='Rock Believer 2023'
                     note='Florianópolis, SC, Brazil'
@@ -137,7 +137,7 @@ export default function RockSection(args: RockArgs) {
                     text={args.shows.scorpions.description} />
 
                 <FlipCard
-                    image={rock_deep_purple_2017}
+                    image={rock_deep_purple_2017.src}
                     title='Deep Purple, Cheap Trick & Tesla'
                     subtitle='Solid Rock Tour'
                     note='JCuritiba, PR, Brazil'

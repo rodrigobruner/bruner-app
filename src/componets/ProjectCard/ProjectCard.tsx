@@ -1,5 +1,6 @@
 import {
     ProjectCardContainer,
+    ProjectImageWrapper,
     ProjectImage
 } from "./ProjectCard.styles";
 
@@ -19,10 +20,14 @@ interface ProjectCardProps {
 export default function ProjectCard(props: ProjectCardProps) {
     return (
         <ProjectCardContainer>
-            <ProjectImage
-                src={props.imageUrl}
-                alt={props.imageAlt}
-            />
+            <ProjectImageWrapper>
+                <ProjectImage
+                    src={props.imageUrl}
+                    alt={props.imageAlt}
+                    fill
+                    sizes="(max-width: 768px) 100vw, 400px"
+                />
+            </ProjectImageWrapper>
             <h3>{props.title}</h3>
             <p>{props.description}</p>
             {props.viewOnGithub && (

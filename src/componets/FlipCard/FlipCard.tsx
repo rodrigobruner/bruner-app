@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   FlipCardContainer,
   FlipCardInner,
@@ -22,7 +23,13 @@ export default function FlipCard(props: FlipCardProps) {
     <FlipCardContainer>
       <FlipCardInner>
         <FlipCardFront>
-          <img src={props.image} alt="Rock Image" style={{ width: '100%', height: '100%', borderRadius: '10px' }} />
+          <Image
+            src={props.image}
+            alt={`${props.title}: ${props.subtitle}`}
+            fill
+            sizes="300px"
+            style={{ objectFit: "fill", borderRadius: "10px" }}
+          />
         </FlipCardFront>
         <FlipCardBack>
           <h1>{props.title}</h1>

@@ -15,7 +15,7 @@ interface AboutArgs {
 export default function AboutSection(args: AboutArgs) {
     return (
         <AboutContainer id="about">
-            <RoundedImage src={bruner_rock} alt="Bruner Avatar" />
+            <RoundedImage src={bruner_rock} alt="Rodrigo Bruner playing air guitar avatar" />
             <AboutTitle>{args.title}</AboutTitle>
         </AboutContainer>
     );

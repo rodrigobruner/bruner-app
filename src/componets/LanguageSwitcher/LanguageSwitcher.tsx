@@ -1,14 +1,18 @@
-// components/LanguageSwitcher.tsx
-import { useTranslation } from "react-i18next";
+"use client";
+
+import { useParams, useRouter } from "next/navigation";
 import * as S from "./LanguageSwitcher.styles";
-import { Ca, Br } from 'react-flag-icons';
+import { Ca, Br } from "react-flag-icons";
+import type { Locale } from "@/i18n/getDictionary";
 
 export default function LanguageSwitcher() {
-  const { i18n } = useTranslation();
-  const language = (i18n.resolvedLanguage ?? i18n.language).split("-")[0];
+  const router = useRouter();
+  const params = useParams<{ locale: Locale }>();
+  const language = params?.locale;
 
-  const handleChangeLanguage = (lng: "en" | "pt") => {
-    if (language !== lng) void i18n.changeLanguage(lng);
+  const handleChangeLanguage = (lng: Locale) => {
+    if (language === lng) return;
+    router.push(`/${lng}${window.location.hash}`);
   };
 
   return (

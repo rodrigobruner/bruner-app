@@ -24,7 +24,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
             <PortifolioTitle>{args.description}</PortifolioTitle>
             <ProjectsGrid>
                 <ProjectCard
-                    imageUrl={vsdui}
+                    imageUrl={vsdui.src}
                     imageAlt={args.projects.vsd_ui.title}
                     title={args.projects.vsd_ui.title}
                     description={args.projects.vsd_ui.description}
@@ -33,7 +33,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
                     company={args.projects.vsd_ui.company}
                 />
                 <ProjectCard
-                    imageUrl={vscentral}
+                    imageUrl={vscentral.src}
                     imageAlt={args.projects.vs_central.title}
                     title={args.projects.vs_central.title}
                     description={args.projects.vs_central.description}
@@ -42,7 +42,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
                     company={args.projects.vs_central.company}
                 />
                 <ProjectCard
-                    imageUrl={vsfood}
+                    imageUrl={vsfood.src}
                     imageAlt={args.projects.vs_food.title}
                     title={args.projects.vs_food.title}
                     description={args.projects.vs_food.description}

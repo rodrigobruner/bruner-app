@@ -6,16 +6,16 @@ import {
 
 
 interface FooterArgs {
-  rights: string;
+  tagline: string;
   contact: string;
 }
 
 export default function Footer(args: FooterArgs) {
+  const currentYear = new Date().getFullYear();
+
   return (
     <FooterContainer role="contentinfo">
-      <p>
-        &copy; {new Date().getFullYear()} Rodrigo Bruner. {args.rights}
-      </p>
+      <p>{args.tagline.replace("{year}", String(currentYear))}</p>
       <SocialMenu>
         <a
           href="https://linkedin.com/in/rodrigobruner"

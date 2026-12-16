@@ -1,4 +1,7 @@
+"use client";
+
 import { useState } from "react";
+import Image from "next/image";
 import {
   Container,
   Inner,
@@ -47,7 +50,7 @@ export default function BadgeFlip({
     >
       <Inner className={flipped ? "is-flipped" : ""}>
         <Front>
-          <img src={imageSrc} alt={imageAlt} />
+          <Image src={imageSrc} alt={imageAlt} fill style={{ objectFit: "contain" }} />
         </Front>
 
         <Back>

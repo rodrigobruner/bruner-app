@@ -44,7 +44,7 @@ export default function MainSection(args: MainArgs) {
             </a>
           </SocialMenu>
         </TextGroup>
-        <Image src={bruner_logo} alt="Bruner Avatar" />
+        <Image src={bruner_logo} alt="Rodrigo Bruner avatar illustration" priority />
       </Content>
     </MainContainer>
   );

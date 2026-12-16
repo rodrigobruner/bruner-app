@@ -1,4 +1,5 @@
 import styled from "styled-components"
+import NextImage from "next/image"
 
 // --------------------------------------------------
 //Home section 
@@ -137,7 +138,7 @@ export const SocialMenu = styled.nav`
   }
 `;
 
-export const Image = styled.img`
+export const Image = styled(NextImage)`
   width: min(500px, 45%);
   height: auto;
   border-radius: 35%;

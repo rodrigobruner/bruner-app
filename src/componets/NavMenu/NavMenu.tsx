@@ -1,3 +1,5 @@
+"use client";
+
 import { useCallback, useEffect, useState, type JSX, type MouseEvent } from "react";
 
 import {

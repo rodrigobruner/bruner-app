@@ -1,4 +1,7 @@
+"use client";
+
 import { useState } from "react";
+import Image from "next/image";
 import {
     TimelineContainer,
     TimelineTitle,
@@ -57,7 +60,9 @@ export default function TimelineSection(args: ItensArgs) {
                             <TimelineItemContent>
                                 <h4>{item.location}</h4>
                                 <p>{item.description}</p>
-                                {item.image && <img src={item.image} />}
+                                {item.image && (
+                                    <Image src={item.image} alt={item.title} width={300} height={200} />
+                                )}
                             </TimelineItemContent>
                         )}
 
