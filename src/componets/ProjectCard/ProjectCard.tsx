@@ -32,13 +32,13 @@ export default function ProjectCard(props: ProjectCardProps) {
             <p>{props.description}</p>
             {props.viewOnGithub && (
                 <a href={props.url} target="_blank" rel="noopener noreferrer">
-                    <FaGithubAlt size={28} color="#fbbf24" />
+                    <FaGithubAlt size={28} color="#92400e" />
                     {props.viewOnGithub}
                 </a>
             )}
             {props.company &&(
                 <a href={props.url} target="_blank" rel="noopener noreferrer">
-                    <MdWorkspacePremium size={28} color="#fbbf24"/> {props.company}
+                    <MdWorkspacePremium size={28} color="#92400e"/> {props.company}
                 </a>
                 
             )}

@@ -47,7 +47,7 @@ export default function RockSection(args: RockArgs) {
                     image={rock_twisted_sister_2026.src}
                     title='Twisted Sister'
                     subtitle='Featuring Sebastian Bach on Lead Vocals'
-                    note='Niagra Falls, ON, Canada'
+                    note='Niagara Falls, ON, Canada'
                     date={args.shows.twisted_sister2026.date}
                     text={args.shows.twisted_sister2026.description} />
 
@@ -140,7 +140,7 @@ export default function RockSection(args: RockArgs) {
                     image={rock_deep_purple_2017.src}
                     title='Deep Purple, Cheap Trick & Tesla'
                     subtitle='Solid Rock Tour'
-                    note='JCuritiba, PR, Brazil'
+                    note='Curitiba, PR, Brazil'
                     date={args.shows.deeppurple.date}
                     text={args.shows.deeppurple.description} />
             </RockGrid>

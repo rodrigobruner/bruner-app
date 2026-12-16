@@ -38,8 +38,8 @@ export const ProjectsGrid = styled.div`
 
 export const PortifolioTitle = styled.h2`
   font-size: clamp(2.5rem, 5vw, 4rem);
-  color: #fbbf24;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #1e293b;
+  text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.35);
   text-align: center;
   width: 100%;
   margin: 0;

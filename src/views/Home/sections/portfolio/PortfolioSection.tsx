@@ -6,9 +6,9 @@ import {
     ProjectsGrid,
 } from "./PortfolioSection.styles"
 
-import vsfood from "../../../../assets/images/portifolio/vs-food.gif"
-import vscentral from "../../../../assets/images/portifolio/vs-central.gif"
-import vsdui from "../../../../assets/images/portifolio/vsd-ui.gif"
+import vsfood from "../../../../assets/images/portifolio/vs-food.webp"
+import vscentral from "../../../../assets/images/portifolio/vs-central.webp"
+import vsdui from "../../../../assets/images/portifolio/vsd-ui.webp"
 
 
 interface PortifolioArgs {

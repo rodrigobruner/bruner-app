@@ -1,0 +1,15 @@
+# Rodrigo Bruner
+
+> Full-stack software engineer. Portfolio site with background, projects, and a Rock section about concerts attended.
+
+Content is available in two languages, each a fully self-contained page.
+
+## Pages
+
+- [English](https://bruner.app/en): Full-stack software engineer, portfolio, and projects, in English.
+- [Português](https://bruner.app/pt): Engenheiro de software full stack, portfólio e projetos, em português.
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/rodrigobruner/)
+- [GitHub](https://github.com/rodrigobruner)

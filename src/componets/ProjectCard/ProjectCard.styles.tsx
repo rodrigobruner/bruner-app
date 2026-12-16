@@ -36,16 +36,16 @@ export const ProjectCardContainer = styled.div`
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    color: #fbbf24;
+    color: #92400e;
     font-size: clamp(1rem, 2.2vw, 1.5rem);
     text-decoration: none;
     transition: color 0.3s ease;
     margin: 0 16px 16px;
 
     &:hover {
-      color: #ffecb3;
+      color: #78350f;
     }
-  } 
+  }
 `;
 
 export const ProjectImageWrapper = styled.div`
