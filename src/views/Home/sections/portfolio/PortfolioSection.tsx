@@ -9,6 +9,9 @@ import {
 import vsfood from "../../../../assets/images/portifolio/vs-food.webp"
 import vscentral from "../../../../assets/images/portifolio/vs-central.webp"
 import vsdui from "../../../../assets/images/portifolio/vsd-ui.webp"
+import outofthenest from "../../../../assets/images/portifolio/out_of_the_nest.webp"
+import vehiclereservation from "../../../../assets/images/portifolio/vehicle_reservation.webp"
+import cleverowl from "../../../../assets/images/portifolio/clever_owl.webp"
 
 
 interface PortifolioArgs {
@@ -51,7 +54,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
                     company={args.projects.vs_food.company}
                 />
                 <ProjectCard
-                    imageUrl="https://github.com/rodrigobruner/out_of_the_nest_android_app/raw/main/images/screen_recording.gif"
+                    imageUrl={outofthenest.src}
                     imageAlt={args.projects.out_of_the_nest.title}
                     title={args.projects.out_of_the_nest.title}
                     description={args.projects.out_of_the_nest.description}
@@ -59,7 +62,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
                     viewOnGithub={args.viewOnGithub}
                 />
                 <ProjectCard
-                    imageUrl="https://github.com/rodrigobruner/car-reservation-system/raw/main/screenshot.gif"
+                    imageUrl={vehiclereservation.src}
                     imageAlt={args.projects.vehicle_reservation.title}
                     title={args.projects.vehicle_reservation.title}
                     description={args.projects.vehicle_reservation.description}
@@ -67,7 +70,7 @@ export default function PortfolioSection(args: PortifolioArgs) {
                     viewOnGithub={args.viewOnGithub}
                 />
                 <ProjectCard
-                    imageUrl="https://github.com/rodrigobruner/cleverOwl/raw/main/screenshot.gif"
+                    imageUrl={cleverowl.src}
                     imageAlt={args.projects.clever_owl.title}
                     title={args.projects.clever_owl.title}
                     description={args.projects.clever_owl.description}

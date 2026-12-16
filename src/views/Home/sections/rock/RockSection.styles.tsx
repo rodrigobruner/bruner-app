@@ -24,7 +24,7 @@ export const RockContainer = styled.section`
 
 export const RockTitle = styled.h2`
   font-size: clamp(2.5rem, 5vw, 4rem);
-  color: #92400e;
+  color: #1e293c;
   text-shadow: none;
   text-align: center;
   width: 100%;
